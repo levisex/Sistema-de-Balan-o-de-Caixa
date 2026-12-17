@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balanceamento</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Sistema de Balanceamento</h1>
+    <h2>Bem-vindo ao Sistema de Balanceamento,
+        Esse sistema irá ajudá-lo a balancear suas finanças pessoais.</h2>
+
+    <h3>Incira o nome do produto : </h3>
+    <input type="text" id="produto" placeholder="Digite o produto">
+    <button onclick="salvarProduto()">Salvar</button>
+
+
+    <h3>Incira o valor para obtenção do produto : </h3>
+    <input type="number" id="custo" placeholder="Digite o custo do produto">
+    <button onclick="salvarProduto()">Salvar</button>
+
+    <h3>Incira o valor que você deseja vender o produto : </h3>
+    <input type="number" id="preco" placeholder="Digite o preço do produto">
+    <button onclick="salvarProduto()">Salvar</button>
+
+
+
+
+
+
+
+    <script src="script.js"> </script>
+</body>
+</html>
