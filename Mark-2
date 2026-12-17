@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Balanceamento</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Sistema de Balanceamento</h1>
+
+    <h2>
+        Bem-vindo ao Sistema de Balanceamento!
+        Controle o estoque e os lucros do seu depósito de bebidas.
+    </h2>
+
+
+    <h2>Cadastro de produtos</h2>
+
+    <h3>Nome do produto:</h3>
+    <input type="text" id="produto" placeholder="Digite o nome do produto">
+
+
+    <h3>Valor de compra do fardo:</h3>
+    <input type="number" id="custo" placeholder="Digite o valor do fardo" step="0.01">
+
+
+    <h3>Quantidade de bebidas no fardo:</h3>
+    <input type="number" id="preco" placeholder="Digite a quantidade" step="1">
+
+
+    <h3>Valor unitário de venda:</h3>
+    <input type="number" id="quantidade" placeholder="Digite o preço de venda" step="0.01">
+
+
+    <br><br>
+
+    <button onclick="salvarProduto()">
+        Cadastrar produto
+    </button>
+
+
+    <h2>Produtos cadastrados:</h2>
+
+    <div id="listaProdutos"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
